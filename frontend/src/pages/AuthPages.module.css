@@ -1,0 +1,35 @@
+.form {
+  display: grid;
+  gap: 1rem;
+}
+
+.metaRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 0.4rem;
+}
+
+.mutedLink {
+  color: var(--color-primary);
+  font-weight: 700;
+}
+
+.footer {
+  margin-top: 2rem;
+  text-align: center;
+  color: rgba(76, 97, 108, 0.94);
+}
+
+.gridTwo {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+@media (max-width: 640px) {
+  .gridTwo {
+    grid-template-columns: 1fr;
+  }
+}

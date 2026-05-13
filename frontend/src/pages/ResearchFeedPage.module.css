@@ -1,0 +1,80 @@
+.topStrip {
+  display: grid;
+  gap: 1rem;
+}
+
+.heroCard {
+  padding: 1.7rem;
+  border-radius: var(--radius-xl);
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.96), rgba(242, 244, 245, 0.92));
+  box-shadow: var(--shadow-panel);
+}
+
+.heroTitle {
+  margin: 1rem 0 0;
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(1.8rem, 4vw, 2.75rem);
+  line-height: 1.06;
+  letter-spacing: -0.05em;
+  max-width: 15ch;
+}
+
+.heroMeta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.2rem;
+  margin-top: 1rem;
+  color: rgba(76, 97, 108, 0.88);
+  font-weight: 600;
+}
+
+.layout {
+  margin-top: 1.8rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(18rem, 0.72fr);
+  gap: 1.25rem;
+}
+
+.stack {
+  display: grid;
+  gap: 1rem;
+}
+
+.sideCard {
+  padding: 1.45rem;
+  border-radius: var(--radius-lg);
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: var(--shadow-soft);
+}
+
+.sideMetric {
+  margin-top: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.sideMetric strong {
+  font-family: 'Manrope', sans-serif;
+  font-size: 1.6rem;
+  letter-spacing: -0.04em;
+}
+
+.searchBar {
+  width: 100%;
+  border: 1px solid rgba(64, 72, 74, 0.1);
+  border-radius: 999px;
+  padding: 0.82rem 1rem;
+  background: rgba(255, 255, 255, 0.88);
+}
+
+.searchBar:focus {
+  outline: none;
+  box-shadow: 0 0 0 4px rgba(0, 70, 73, 0.08);
+}
+
+@media (max-width: 960px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+}

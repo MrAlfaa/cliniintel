@@ -1,0 +1,53 @@
+.fieldWrap {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.primaryButton,
+.secondaryButton {
+  width: 100%;
+  border: none;
+  border-radius: 1rem;
+  padding: 1rem 1.25rem;
+  font-family: 'Manrope', sans-serif;
+  font-weight: 800;
+  font-size: 0.98rem;
+  cursor: pointer;
+  transition:
+    transform 180ms ease,
+    box-shadow 180ms ease,
+    background-color 180ms ease,
+    border-color 180ms ease,
+    color 180ms ease;
+}
+
+.primaryButton {
+  color: white;
+  background: var(--gradient-primary);
+  box-shadow: 0 14px 32px rgba(0, 70, 73, 0.18);
+}
+
+.primaryButton:hover {
+  transform: translateY(-1px);
+}
+
+.secondaryButton {
+  color: var(--color-text);
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(64, 72, 74, 0.12);
+}
+
+.secondaryButton:hover {
+  background: var(--color-surface-low);
+}
+
+.secondaryInline {
+  background: transparent;
+  border: none;
+  color: var(--color-primary);
+  padding: 0;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}

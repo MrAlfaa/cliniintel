@@ -1,0 +1,153 @@
+.sectionHeader {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.4rem;
+}
+
+.sectionHeader h2 {
+  margin: 0;
+  font-family: 'Manrope', sans-serif;
+  font-size: 1.75rem;
+  line-height: 1.1;
+  letter-spacing: -0.04em;
+}
+
+.sectionHeader p {
+  margin: 0.5rem 0 0;
+  color: rgba(76, 97, 108, 0.88);
+}
+
+.card {
+  border-radius: var(--radius-lg);
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: var(--shadow-soft);
+  border: 1px solid rgba(64, 72, 74, 0.06);
+}
+
+.statCard,
+.insightCard,
+.feedCard,
+.sourceCard,
+.reportCard,
+.emptyState {
+  padding: 1.4rem;
+}
+
+.statLabel {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: rgba(76, 97, 108, 0.84);
+  font-weight: 700;
+}
+
+.statValue {
+  margin-top: 0.7rem;
+  font-family: 'Manrope', sans-serif;
+  font-size: 2rem;
+  font-weight: 800;
+  letter-spacing: -0.05em;
+}
+
+.pillRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.filterPill,
+.filterPillActive {
+  border: none;
+  border-radius: 999px;
+  padding: 0.62rem 1rem;
+  background: rgba(255, 255, 255, 0.86);
+  color: rgba(25, 28, 29, 0.72);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.filterPillActive {
+  background: rgba(0, 70, 73, 0.12);
+  color: var(--color-primary);
+}
+
+.badge,
+.badgeWarning,
+.badgeDanger,
+.badgeSuccess {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  border-radius: 999px;
+  padding: 0.35rem 0.7rem;
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.badge {
+  background: rgba(0, 65, 107, 0.1);
+  color: var(--color-tertiary);
+}
+
+.badgeWarning {
+  background: rgba(192, 103, 11, 0.12);
+  color: var(--color-warning);
+}
+
+.badgeDanger {
+  background: rgba(186, 26, 26, 0.1);
+  color: var(--color-danger);
+}
+
+.badgeSuccess {
+  background: rgba(11, 127, 108, 0.12);
+  color: var(--color-success);
+}
+
+.titleRow {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.9rem;
+}
+
+.cardTitle {
+  margin: 0;
+  font-family: 'Manrope', sans-serif;
+  font-size: 1.1rem;
+  letter-spacing: -0.03em;
+}
+
+.cardMeta {
+  margin-top: 0.35rem;
+  color: rgba(76, 97, 108, 0.82);
+  font-size: 0.88rem;
+}
+
+.cardCopy {
+  margin: 1rem 0 0;
+  color: rgba(25, 28, 29, 0.76);
+  line-height: 1.65;
+}
+
+.splitLine {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 1.1rem;
+  gap: 1rem;
+}
+
+.metric {
+  font-family: 'Manrope', sans-serif;
+  font-weight: 800;
+  color: var(--color-primary);
+}
+
+.emptyState {
+  text-align: center;
+  color: rgba(76, 97, 108, 0.86);
+}

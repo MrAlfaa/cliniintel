@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sign In - The Clinical Curator</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Manrope:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-background": "#191c1e",
+                        "inverse-primary": "#a9c7ff",
+                        "error": "#ba1a1a",
+                        "background": "#f7f9fb",
+                        "on-primary": "#ffffff",
+                        "surface-container-highest": "#e0e3e5",
+                        "inverse-surface": "#2d3133",
+                        "surface": "#f7f9fb",
+                        "on-tertiary": "#ffffff",
+                        "on-tertiary-fixed": "#00201d",
+                        "surface-dim": "#d8dadc",
+                        "surface-container": "#eceef0",
+                        "on-secondary-fixed-variant": "#004f4f",
+                        "on-primary-container": "#c8daff",
+                        "outline-variant": "#c2c6d4",
+                        "surface-bright": "#f7f9fb",
+                        "secondary": "#006a6a",
+                        "on-error": "#ffffff",
+                        "on-surface-variant": "#424752",
+                        "primary-container": "#005eb8",
+                        "tertiary-fixed-dim": "#71d7cd",
+                        "inverse-on-surface": "#eff1f3",
+                        "surface-container-high": "#e6e8ea",
+                        "primary": "#00478d",
+                        "tertiary": "#00514b",
+                        "outline": "#727783",
+                        "on-primary-fixed-variant": "#00468c",
+                        "on-secondary-fixed": "#002020",
+                        "secondary-container": "#90efef",
+                        "on-surface": "#191c1e",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-container": "#85ebe0",
+                        "on-primary-fixed": "#001b3d",
+                        "surface-variant": "#e0e3e5",
+                        "on-tertiary-fixed-variant": "#00504a",
+                        "secondary-fixed-dim": "#76d6d5",
+                        "on-secondary-container": "#006e6e",
+                        "primary-fixed": "#d6e3ff",
+                        "on-secondary": "#ffffff",
+                        "surface-container-low": "#f2f4f6",
+                        "tertiary-fixed": "#8ef4e9",
+                        "surface-tint": "#005db6",
+                        "error-container": "#ffdad6",
+                        "primary-fixed-dim": "#a9c7ff",
+                        "on-error-container": "#93000a",
+                        "secondary-fixed": "#93f2f2",
+                        "tertiary-container": "#006b64"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .clinical-aura {
+            background: linear-gradient(135deg, #00478d 0%, #005eb8 100%);
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface antialiased">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#f7f9fb] dark:bg-[#191c1e]">
+<div class="flex justify-between items-center px-12 py-6 max-w-[1600px] mx-auto">
+<div class="text-2xl font-black tracking-tighter text-[#191c1e] dark:text-[#e2e2e6] font-['Manrope']">
+                The Clinical Curator
+            </div>
+<nav class="hidden md:flex items-center gap-8 font-['Manrope'] font-semibold tracking-tight">
+<a class="text-[#44474e] dark:text-[#c4c6d0] hover:text-[#005EB8] hover:bg-[#f2f4f6]/50 transition-colors scale-95 active:scale-90 duration-200" href="#">Research</a>
+<a class="text-[#44474e] dark:text-[#c4c6d0] hover:text-[#005EB8] hover:bg-[#f2f4f6]/50 transition-colors scale-95 active:scale-90 duration-200" href="#">Methodology</a>
+<a class="text-[#44474e] dark:text-[#c4c6d0] hover:text-[#005EB8] hover:bg-[#f2f4f6]/50 transition-colors scale-95 active:scale-90 duration-200" href="#">API</a>
+<a class="text-[#44474e] dark:text-[#c4c6d0] hover:text-[#005EB8] hover:bg-[#f2f4f6]/50 transition-colors scale-95 active:scale-90 duration-200" href="#">About</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="px-6 py-2 text-[#005EB8] font-['Manrope'] font-semibold hover:bg-[#f2f4f6]/50 transition-colors rounded-xl">View Demo</button>
+<button class="px-6 py-2 bg-primary-container text-on-primary rounded-xl font-['Manrope'] font-semibold shadow-lg shadow-primary/10 transition-transform active:scale-95">Sign In</button>
+</div>
+</div>
+</header>
+<main class="min-h-screen pt-24 flex flex-col md:flex-row overflow-hidden">
+<!-- Left Side: Login Form -->
+<section class="w-full md:w-[45%] flex items-center justify-center p-8 lg:p-16 bg-surface">
+<div class="w-full max-w-md">
+<div class="mb-10">
+<h1 class="text-4xl font-headline font-extrabold tracking-tight text-on-surface mb-3">
+                        Welcome back
+                    </h1>
+<p class="text-on-surface-variant font-body">
+                        Access the health misinformation detection portal.
+                    </p>
+</div>
+<form class="space-y-6">
+<div class="space-y-2">
+<label class="block text-sm font-medium font-label text-on-surface" for="email">Email Address</label>
+<input class="w-full px-4 py-3 rounded-xl bg-surface-container-lowest border-none outline outline-variant/15 focus:ring-2 focus:ring-primary transition-all font-body" id="email" name="email" placeholder="researcher@clinicalcurator.org" type="email"/>
+</div>
+<div class="space-y-2">
+<label class="block text-sm font-medium font-label text-on-surface" for="password">Password</label>
+<input class="w-full px-4 py-3 rounded-xl bg-surface-container-lowest border-none outline outline-variant/15 focus:ring-2 focus:ring-primary transition-all font-body" id="password" name="password" placeholder="••••••••" type="password"/>
+</div>
+<div class="flex items-center justify-between">
+<label class="flex items-center gap-2 cursor-pointer group">
+<input class="w-5 h-5 rounded border-outline-variant/30 text-primary focus:ring-primary" type="checkbox"/>
+<span class="text-sm font-label text-on-surface-variant group-hover:text-on-surface transition-colors">Remember me</span>
+</label>
+<a class="text-sm font-label text-primary font-semibold hover:underline decoration-primary underline-offset-4" href="#">Forgot password?</a>
+</div>
+<div class="pt-4 space-y-4">
+<button class="w-full clinical-aura text-white py-4 rounded-xl font-headline font-bold text-lg shadow-xl shadow-primary/20 transition-all hover:scale-[1.01] active:scale-95" type="submit">
+                            Sign In
+                        </button>
+<button class="w-full py-4 rounded-xl font-headline font-semibold text-primary border border-primary/10 hover:bg-surface-container-low transition-colors" type="button">
+                            View Demo
+                        </button>
+</div>
+</form>
+<div class="mt-12 flex items-center gap-4 p-4 rounded-xl bg-surface-container-low">
+<div class="flex-shrink-0 w-10 h-10 rounded-full bg-secondary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-on-secondary-container" data-icon="verified_user">verified_user</span>
+</div>
+<div>
+<p class="text-sm font-label font-bold text-on-secondary-container">Clinical Integrity Protocol</p>
+<p class="text-xs font-body text-on-surface-variant">Authenticated sessions are end-to-end encrypted.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Right Side: Trust Panel -->
+<section class="hidden md:flex w-full md:w-[55%] relative items-center justify-center overflow-hidden bg-surface-container">
+<!-- Background Abstract Visual -->
+<div class="absolute inset-0 z-0">
+<div class="absolute top-[-10%] right-[-10%] w-[60%] h-[60%] bg-secondary-container/20 rounded-full blur-[120px]"></div>
+<div class="absolute bottom-[-10%] left-[-10%] w-[50%] h-[50%] bg-primary-container/10 rounded-full blur-[100px]"></div>
+<div class="absolute inset-0 flex items-center justify-center opacity-30">
+<img alt="Abstract medical network" class="w-full h-full object-cover mix-blend-multiply filter grayscale" data-alt="Minimalist abstract digital visualization of a DNA double helix merging with a network of nodes in soft blue and white tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuClyDZ_vFm8tppQy9RSoq9ubxTbOPWzPlgGK0UqsrVwjs97ZPZX0oPRalPvWtLp0VJvGpIpPmAq2AzvFl3y_NosXazfWVhYxA3aMQA2LFeXmVx9i1CXbneSm0Z1rkOZ767xZ26kpWj4LFYZ3nTd6VQ4uEigB7qEYtt9QuNEtDnNwKE_INnWuzAGVWrcf3rLbTuKs2mAmV2Ds0RaHM7zDz_uOvalfbg2xt8DCqY97apQH0hRNLM21khCV5SWCvLBpldD5I2wm1DkOQo"/>
+</div>
+</div>
+<!-- Content Card -->
+<div class="relative z-10 w-full max-w-2xl px-12">
+<div class="glass-panel p-12 rounded-[2rem] shadow-2xl shadow-on-background/5 border border-white/40">
+<div class="mb-12">
+<span class="inline-block px-4 py-1.5 rounded-full bg-secondary-container text-on-secondary-container font-label text-xs font-bold tracking-widest uppercase mb-6">Analytical Intelligence</span>
+<h2 class="text-5xl font-headline font-black text-on-background leading-tight mb-6">
+                            Analyze health claims with <span class="text-primary">explainable AI</span> and evidence-backed insights.
+                        </h2>
+</div>
+<div class="grid grid-cols-1 gap-8">
+<div class="flex gap-6 items-start">
+<div class="flex-shrink-0 mt-1">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="psychology">psychology</span>
+</div>
+<div>
+<h3 class="text-xl font-headline font-bold text-on-background mb-1">BioBERT-based analysis</h3>
+<p class="text-on-surface-variant leading-relaxed">State-of-the-art biomedical language models trained to detect nuanced linguistic patterns in health misinformation.</p>
+</div>
+</div>
+<div class="flex gap-6 items-start">
+<div class="flex-shrink-0 mt-1">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="library_books">library_books</span>
+</div>
+<div>
+<h3 class="text-xl font-headline font-bold text-on-background mb-1">Evidence from PubMed and WHO</h3>
+<p class="text-on-surface-variant leading-relaxed">Cross-referenced against millions of peer-reviewed journals and global health organization directives in real-time.</p>
+</div>
+</div>
+<div class="flex gap-6 items-start">
+<div class="flex-shrink-0 mt-1">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="visibility">visibility</span>
+</div>
+<div>
+<h3 class="text-xl font-headline font-bold text-on-background mb-1">Transparent explanations</h3>
+<p class="text-on-surface-variant leading-relaxed">No black-box decisions. Receive detailed rationales for every truth-score assigned to clinical claims.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#f7f9fb] dark:bg-[#191c1e] w-full py-12 px-12 border-t border-[#c2c6d4]/15">
+<div class="flex flex-col md:flex-row justify-between items-center gap-6 max-w-[1600px] mx-auto font-['Inter'] text-sm tracking-normal">
+<div class="font-['Manrope'] font-bold text-[#191c1e] dark:text-[#e2e2e6]">
+                The Clinical Curator
+            </div>
+<div class="text-[#44474e] dark:text-[#c4c6d0]">
+                © 2024 Clinical Curator Systems. Built for medical integrity.
+            </div>
+<nav class="flex gap-8">
+<a class="text-[#44474e] dark:text-[#c4c6d0] hover:underline decoration-[#005EB8] underline-offset-4 transition-opacity duration-200 hover:opacity-80" href="#">Privacy Policy</a>
+<a class="text-[#44474e] dark:text-[#c4c6d0] hover:underline decoration-[#005EB8] underline-offset-4 transition-opacity duration-200 hover:opacity-80" href="#">Terms of Service</a>
+<a class="text-[#44474e] dark:text-[#c4c6d0] hover:underline decoration-[#005EB8] underline-offset-4 transition-opacity duration-200 hover:opacity-80" href="#">Security Disclosure</a>
+<a class="text-[#44474e] dark:text-[#c4c6d0] hover:underline decoration-[#005EB8] underline-offset-4 transition-opacity duration-200 hover:opacity-80" href="#">Contact Support</a>
+</nav>
+</div>
+</footer>
+</body></html>

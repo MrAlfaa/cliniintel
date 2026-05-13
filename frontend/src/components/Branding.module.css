@@ -1,0 +1,86 @@
+.brandLockup {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.brandMark {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 0.9rem;
+  background: var(--gradient-primary);
+  display: grid;
+  place-items: center;
+  color: white;
+  box-shadow: 0 10px 22px rgba(0, 70, 73, 0.16);
+}
+
+.brandText {
+  display: flex;
+  flex-direction: column;
+}
+
+.brandName {
+  font-family: 'Manrope', sans-serif;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  color: var(--color-primary);
+}
+
+.brandSubline {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: rgba(76, 97, 108, 0.86);
+  font-weight: 700;
+}
+
+.featureCard {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+  padding: 1.35rem;
+  background: rgba(255, 255, 255, 0.74);
+  border: 1px solid rgba(64, 72, 74, 0.08);
+  box-shadow: 0 12px 32px rgba(25, 28, 29, 0.04);
+  backdrop-filter: blur(12px);
+}
+
+.featureCard::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(0, 70, 73, 0.06), transparent 70%);
+  pointer-events: none;
+}
+
+.featureHeader {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  margin-bottom: 0.8rem;
+}
+
+.featureIcon {
+  width: 2.6rem;
+  height: 2.6rem;
+  border-radius: 0.85rem;
+  background: rgba(0, 70, 73, 0.1);
+  display: grid;
+  place-items: center;
+  color: var(--color-primary);
+}
+
+.featureTitle {
+  margin: 0;
+  font-family: 'Manrope', sans-serif;
+  font-size: 1rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+.featureDescription {
+  margin: 0;
+  color: rgba(25, 28, 29, 0.72);
+  line-height: 1.65;
+}
